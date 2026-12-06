@@ -16,4 +16,5 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Changed
 
+- The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Bench", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, ruff to 0.17.6, types-markdown to 3.11.3.20261108, virtualenv to 21.14.13 and zizmor to 1.32.0; the rejection lock moves coverage to 7.17.3; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
