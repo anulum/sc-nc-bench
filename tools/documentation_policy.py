@@ -18,7 +18,7 @@ from pathlib import Path
 
 MAX_BYTES = 2_097_152
 SELECTED_INPUTS = {
-    "mkdocs.yml": "fc4b06620c51eb02d5bed5d5f1d5196d1af2124c1cfba7ea955fb25f82bc569f",
+    "mkdocs.yml": "7084771be172d3dc71c1fb3aae4dffd6fc4568ef066b6d000933408b41117e15",
     "tools/documentation_hooks.py": "5adfa254867ddd14afcb67d3a4f1b433b390332781ec867e52a7fa92a96655fd",
     "CITATION.cff": "9728bad829f2c9c65e6f35ab0875f1e5aa24a8c47d9c962c22de2fe1554077ce",
     ".zenodo.json": "1571684530ce37a1ff92c307462ab459fa74dcf6c2c52f1cea1d8ae32a264317",
@@ -28,10 +28,12 @@ ROOT_DOCUMENTS = frozenset(
         "ARCHITECTURE.md",
         "CHANGELOG.md",
         "CODE_OF_CONDUCT.md",
+        "COMPLIANCE.md",
         "CONTRIBUTING.md",
         "CONTRIBUTORS.md",
         "GOVERNANCE.md",
         "NOTICE.md",
+        "PRACTICES.md",
         "README.md",
         "ROADMAP.md",
         "SECURITY.md",
@@ -78,8 +80,14 @@ FORBIDDEN_TEXT = re.compile(
     r"\b(?:codex|claude|openai|chatgpt|gemini)\b|\b(?:INFRA-|RWARCH-\d+\b)",
     re.IGNORECASE,
 )
+# The public README carries exactly three static support badges with live targets:
+# GitHub Sponsors, Buy Me a Coffee and the AGPL licence. Any other shields image is refused.
 UNSUPPORTED_CLAIM = re.compile(
-    r"10\.\d{4,9}/|doi\.org/|img\.shields\.io/|/releases/tag/|"
+    r"10\.\d{4,9}/|doi\.org/|"
+    r"img\.shields\.io/(?!badge/(?:"
+    r"Sponsor-GitHub%20Sponsors-ea4aaa\?logo=githubsponsors&logoColor=white"
+    r"|Buy%20Me%20a%20Coffee-anulum-ffdd00\?logo=buymeacoffee&logoColor=black"
+    r"|License-AGPL_v3-blue\.svg)\Z)|/releases/tag/|"
     r"pypi\.org/project/sc[-_]nc[-_]bench|"
     r"(?:pip3?|uv\s+pip)\s+install\s+sc[-_]nc[-_]bench|"
     r"sc-nc-bench\s+(?:bench|profile|measure|compare|rank)\b",
