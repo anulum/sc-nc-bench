@@ -20,6 +20,7 @@ SC-NC-BENCH — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-nc-bench)](https://api.reuse.software/info/github.com/anulum/sc-nc-bench)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17627/badge)](https://www.bestpractices.dev/projects/17627)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24986698.svg)](https://doi.org/10.5281/zenodo.24986698)
 
 SC-NC Bench is being built as the benchmark layer split out of SC-NeuroCore: the workload suites that compare engines, compilers and trained networks, the adapter runs that put other frameworks on the same workloads, profiling, and the energy accounting that keeps measured and estimated figures apart. It imports SC-NC Core, SC-NC Engine, SC-NC Analysis, SC-NC Compiler, SC-NC Learn and SC-NC Bridges. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed benchmark runner, workload suite, energy accountant or qualified record schema.
 
@@ -80,7 +81,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
 ## Licence
