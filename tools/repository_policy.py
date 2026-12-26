@@ -130,6 +130,11 @@ REQUIRED_PATHS = frozenset(
 )
 PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
     (
+        ".taplo.toml",
+        ".vale.ini",
+        ".vale/styles/House/British.yml",
+        ".vale/styles/House/Promotional.yml",
+        ".yamllint.yaml",
         "LICENSES/AGPL-3.0-or-later.txt",
         "LICENSES/LicenseRef-Owner-Supplied-Emblem.txt",
         "native-tool-provenance.json",
@@ -144,6 +149,7 @@ PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
         "tests/test_repository_git.py",
         "tests/test_repository_policy.py",
         "tests/test_repository_tree.py",
+        "tests/test_text_checks.py",
         "tests/test_workflow_rules.py",
         "tests/test_workflow_yaml.py",
         "tools/bootstrap_native_tools.py",
@@ -162,6 +168,11 @@ PUBLIC_PATHS = REQUIRED_PATHS | frozenset(
 )
 
 SELECTED_CONFIGURATION = {
+    ".vale.ini": "d3cd63c8d654455b902d359a7fd6c8522f268a51459bfe95a8bbe93b4d26ad3d",
+    ".vale/styles/House/British.yml": "62cc637b7be635fc2e0f0725a2cf93c79eb1817529dda18387f278a96be463fb",
+    ".vale/styles/House/Promotional.yml": "dee9b521225b4d3c26be272de9c356671fc54b04a1d00df19ba999d0adcd5854",
+    ".taplo.toml": "663fffe350160d7fc75c4999e468f55dd0e05803fa63955267be3c84dcdb0720",
+    ".yamllint.yaml": "71bc5d506117abe4aafe4b3c24bd4740f36003da2a2609c61ed251a1a0140992",
     ".gitignore": "53cdaf2435b584f8695296690c9f05da322b0095c90db77b730bf4e8f9530c41",
     ".gitattributes": "7edcb9483ff3e4cebe522aa543fe9fa538f1bcf9c01ceb6b4e2b76f0b7c33029",
     ".github/dependabot.yml": "2ef36d3a119a6dbe9b366c2e3cb24f21f5eea0d6b0390b9e55bbce51d532babb",
@@ -260,7 +271,7 @@ class InventoryReport:
 
 
 def admit_root(root: Path) -> Path | InventoryIssue:
-    """Normalize a caller root and refuse invalid names or linked ancestors.
+    """Normalise a caller root and refuse invalid names or linked ancestors.
 
     Parameters
     ----------

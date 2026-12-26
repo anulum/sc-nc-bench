@@ -13,6 +13,7 @@ SC-NC-BENCH — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ SC-NC-BENCH — repository foundation
 3. **Comparable results:** every result names its suite, environment and lane, and measured and estimated figures stay apart.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - public activation and release;
 - any claim beyond the records this repository qualifies.
 
