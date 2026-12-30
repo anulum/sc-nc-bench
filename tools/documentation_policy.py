@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/sc-nc-bench/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "3a33ac313c87cbd570c9d38d2fe3b15059ed0aee4ebabb1f6093d7e5b5f02b83",
-    "tools/documentation_hooks.py": "c1713b5bd77b81f3426e916891da25988295a34430e47ebbca3e99304757f4e6",
+    "tools/documentation_hooks.py": "9cd58c3742cde7d02f2eb41024a6abd1e515989e24ad35aa26b5b8e49ce0bef5",
     "CITATION.cff": "0b5d18af4d3cdde1919911a1729597aa48a830832bb9bdd70fe08bfd054051ce",
     ".zenodo.json": "1571684530ce37a1ff92c307462ab459fa74dcf6c2c52f1cea1d8ae32a264317",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
